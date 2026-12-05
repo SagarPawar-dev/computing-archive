@@ -51,7 +51,8 @@ computing-archive/
 ├── .gitignore              # Ignored files (passwords, temp keys, env files)
 ├── bandit/                 # OverTheWire: Bandit wargame writeups
 │   ├── bandit00-to-05.md   # Levels 00-05 (Completed ✅)
-│   └── bandit06-to-10.md   # Levels 06-10 (In Progress)
+│   ├── bandit06-to-10.md   # Levels 06-10 (Completed ✅)
+│   └── bandit11-to-15.md   # Levels 11-15 (In Progress)
 ├── linux/                  # Personal Linux command references & Upskill/SadServers notes
 ├── networking/             # Protocol notes, curl/dig/nc labs
 ├── fullstack/              # Odin Project architecture notes & extensions (TS, Tailwind)
@@ -78,11 +79,12 @@ computing-archive/
 * **Documentation & Writeups:**
   * [`bandit/bandit00-to-05.md`](bandit/bandit00-to-05.md) *(Levels 00–05 Completed ✅)*
   * [`bandit/bandit06-to-10.md`](bandit/bandit06-to-10.md) *(Levels 06–10 Completed ✅)*
+  * [`bandit/bandit11-to-15.md`](bandit/bandit11-to-15.md) *(Levels 11–15 In Progress 🔄)*
 * **Key Topics:** SSH, file permissions, streams (`stdin`, `stdout`, `stderr`), pipelines, `grep`, `find`, `sort`, `uniq`, `strings`, `base64`.
 * **Progress Checklist:**
   - [x] **Levels 00 → 05:** SSH basics, special filenames (`-`, spaces), hidden files (`.` / `..`), `file`, `find` ([writeups](bandit/bandit00-to-05.md))
   - [x] **Levels 06 → 10:** Root `find /`, `stderr` (`2>/dev/null`), `grep`, `sort | uniq -u`, `strings`, `base64` ([writeups](bandit/bandit06-to-10.md))
-  - [ ] **Levels 11 → 15:** Text ciphers (`tr`), compression archives (`tar`/`gzip`/`bzip2`), SSH keys & ports (`nc`, `openssl`)
+  - [ ] **Levels 11 → 15:** Text ciphers (`tr`), compression archives (`tar`/`gzip`/`bzip2`), SSH keys & ports (`nc`, `openssl`) ([writeups](bandit/bandit11-to-15.md))
   - [ ] **Levels 16 → 34:** Port scanning, SUID binaries, cron jobs, shell escapes, and Git internals
 
 #### 🐧 [Linux Upskill Challenge](https://linuxupskillchallenge.com/)
